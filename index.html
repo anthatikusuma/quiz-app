@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container" id="quiz-container">
+        <!-- Progress Bar Indicator -->
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen">
+            <div class="quiz-header">
+                <span class="question-number" id="question-number">Question 1 of 5</span>
+                <span class="score-tracker" id="score-tracker">Score: 0</span>
+            </div>
+            <h2 class="question-text" id="question-text">Loading question...</h2>
+            <div class="options-container" id="options-container">
+                <!-- Buttons will be injected dynamically via JS -->
+            </div>
+            <button class="control-btn hidden" id="next-btn">Next Question</button>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="result-screen" class="hidden">
+            <div class="result-icon">🎉</div>
+            <h2>Quiz Completed!</h2>
+            <p class="final-score-text">You scored <span id="final-score">0</span> out of <span id="total-questions">0</span></p>
+            <p class="percentage-text" id="percentage-text">0%</p>
+            <button class="control-btn" id="restart-btn">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
